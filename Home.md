@@ -2,10 +2,11 @@
 
 >Yocto releases tested on Host machine versions
 
-   | Yocto | Host |
-   | :--- | :--- |
-   | Dunfell | `Ubuntu 18.04` |
-   | Kirkstone | `Ubuntu 22.04` |
+   
+   | Yocto | Host | Yocto | Host | Host | Host |
+   | :--- | :--- | :--- | :--- | :--- | :--- |
+   | <img src="https://github.com/user-attachments/assets/5ef6b2da-fbf1-48d3-8d4a-3698d23c73f4" width="60px" height="60px" /> | <img src="https://github.com/user-attachments/assets/5ef6b2da-fbf1-48d3-8d4a-3698d23c73f4" width="60px" height="60px" /> | <img src="https://github.com/user-attachments/assets/5ef6b2da-fbf1-48d3-8d4a-3698d23c73f4" width="60px" height="60px" /> | <img src="https://github.com/user-attachments/assets/5ef6b2da-fbf1-48d3-8d4a-3698d23c73f4" width="60px" height="60px" /> | <img src="https://github.com/user-attachments/assets/3ef857fa-9844-439d-a7a3-1608f2c390ff" width="60" height="60" /> | <img src="https://github.com/user-attachments/assets/3ef857fa-9844-439d-a7a3-1608f2c390ff" width="60" height="60" /> |
+   | <img src="https://github.com/user-attachments/assets/5ef6b2da-fbf1-48d3-8d4a-3698d23c73f4" width="60px" height="60px" /> |<img src="https://github.com/user-attachments/assets/5ef6b2da-fbf1-48d3-8d4a-3698d23c73f4" width="60px" height="60px"/>  | <img src="https://github.com/user-attachments/assets/5ef6b2da-fbf1-48d3-8d4a-3698d23c73f4" width="60px" height="60px" /> | <img src="https://github.com/user-attachments/assets/5ef6b2da-fbf1-48d3-8d4a-3698d23c73f4" width="60px" height="60px" /> | <img src="https://github.com/user-attachments/assets/3ef857fa-9844-439d-a7a3-1608f2c390ff" width="60" height="60" /> | <img src="https://github.com/user-attachments/assets/3ef857fa-9844-439d-a7a3-1608f2c390ff" width="60" height="60" /> |
 
 >Please ensure you have git installed in your host machine.
 
